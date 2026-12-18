@@ -1,0 +1,4 @@
+﻿target/
+actions_log.jsonl
+*.log
+.DS_Store
