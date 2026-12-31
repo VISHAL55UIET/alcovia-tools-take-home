@@ -1,4 +1,4 @@
-# Alcovia SDE Intern Take-Home//
+# Alcovia SDE Intern Take-Home
 
 Take-home assignment for the SDE Intern (AI Agents & Internal Systems) role at Alcovia.
 
